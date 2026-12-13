@@ -127,7 +127,7 @@ function getDisplayName(user: User, guildId: string | undefined) {
     return nickname || UsernameUtils.getName(user);
 }
 
-function typingUserColor(guildId?: string, userId: string): string | undefined {
+function typingUserColor(guildId: string | undefined, userId: string): string | undefined {
     if (!settings.store.showRoleColors) return;
 
     if (Settings.plugins.CustomUserColors.enabled) {
