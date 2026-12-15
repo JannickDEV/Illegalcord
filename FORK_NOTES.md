@@ -27,6 +27,9 @@ Removed after a source review (2026-11-09, upstream commit `6f861c0`).
 - `scripts/tests/sendTrail.test.mjs`: only tests the removed SendTrail plugin
 - `scripts/tests/fakeMuteAndDeafen.test.mjs`: only tests the removed FakeMuteAndDeafen plugin
 
+**Upstream workflows**
+- `.github/workflows/issue-malware-guard.yml` (2026-12-15): grants a third-party action `issues: write` on every issue comment and needs a secret this fork doesn't have
+
 **Surveillance of other users**
 - `Surveillance`, `stalker`, `OSINTToolkit` (sends looked-up user IDs to `api.cord.cat`), `presenceLab`
 
