@@ -25,7 +25,8 @@
         "src/illegalcordplugins/sendTrail/**",
         "scripts/tests/sendTrail.test.mjs",
         "scripts/tests/fakeMuteAndDeafen.test.mjs",
-        ".github/workflows/issue-malware-guard.yml"
+        ".github/workflows/issue-malware-guard.yml",
+        ".github/workflows/nixpkgsUpdate.yml"
     ],
     "forkOwnedFiles": [
         "README.md",
